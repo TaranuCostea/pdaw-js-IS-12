@@ -34,5 +34,28 @@ document.getElementById("calculeaza").addEventListener("click", function () {
     rezultat.style.display = "none";
     return;
   }
+  const valoare = litri / km * 100;
+  const consum = valoare.toFixed(1);
+  rezultat.classList.remove("mic", "normal", "mare");
+  let verdict;
+  if (valoare < 6) {
+    verdict = "Consum mic";
+    rezultat.classList.add("mic");
+  } else if (valoare < 9) {
+    verdict = "Consum normal";
+    rezultat.classList.add("normal");
+  } else {
+    verdict = "Consum mare: veniți la service";
+    rezultat.classList.add("mare");
+  }
+  consumText.textContent = "Consum: " + consum + " litri la 100 km";
+  verdictText.textContent = verdict;
+  rezultat.style.display = "block";
+});
+document.getElementById("sterge").addEventListener("click", function () {
+  inputLitri.value = "";
+  inputKm.value = "";
+  ascundeEroare(inputLitri, eroareLitri);
+  ascundeEroare(inputKm, eroareKm);
+  rezultat.style.display = "none";
   });
-  
