@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service auto Piston</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+    <h1>🔧 Service auto Piston</h1>
+    <p class="subtitle">Cât consumă mașina ta?</p>
+  <label for="litri">Litri consumați</label>
+    <input type="text" id="litri">
+    <div class="eroare" id="eroare-litri">Între 1 și 200 de litri</div>
+  <label for="km">Kilometri parcurși</label>
+    <input type="text" id="km">
+    <div class="eroare" id="eroare-km">Între 10 și 5000 km</div>
+    <button id="calculeaza">Calculează</button>
+    <button id="sterge" class="sterge">Șterge</button>
+  <div id="rezultat" class="rezultat">
+      <div id="consum" class="consum"></div>
+      <div id="verdict" class="verdict"></div>
+  </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
